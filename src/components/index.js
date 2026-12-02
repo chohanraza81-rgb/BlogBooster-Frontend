@@ -1,4 +1,4 @@
-// Central imports so pages can do: import { Button, Card } from '@/components';
+// Existing exports from Phase 3B + Phase 3C additions
 export { default as Button } from './ui/Button';
 export { Input, Textarea, Select } from './ui/Input';
 export { Card, CardHeader, CardBody, CardFooter } from './ui/Card';
@@ -13,3 +13,4 @@ export { default as CreditsChip } from './CreditsChip';
 export { default as EmptyState } from './EmptyState';
 export { default as UpgradeModal } from './UpgradeModal';
 export { default as ErrorModals } from './ErrorModals';
+export { default as ProtectedRoute } from './ProtectedRoute'; // ← NEW
