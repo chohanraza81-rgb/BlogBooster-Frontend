@@ -1,0 +1,232 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ────────────────────────────────────────────────────────── */
+/* BASE                                                       */
+/* ────────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-gray-50 text-navy-700 font-sans text-base;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  h1 {
+    @apply text-h1 font-bold text-navy-900;
+  }
+
+  h2 {
+    @apply text-h2 font-semibold text-navy-900;
+  }
+
+  h3 {
+    @apply text-h3 font-semibold text-navy-900;
+  }
+
+  ::selection {
+    @apply bg-emerald-500/20 text-navy-900;
+  }
+
+  /* Tabular numbers for data (scores, volume, cpc) */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum';
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── */
+/* COMPONENTS                                                 */
+/* ────────────────────────────────────────────────────────── */
+@layer components {
+  /* --- Buttons --- */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 h-10 px-4 rounded-lg
+           text-sm font-medium transition-all duration-150
+           focus:outline-none focus:ring-3 disabled:opacity-50 disabled:cursor-not-allowed
+           whitespace-nowrap;
+  }
+
+  .btn-primary {
+    @apply btn bg-emerald-500 text-white
+           hover:bg-emerald-600 active:bg-emerald-600
+           focus:ring-emerald-500/30;
+  }
+
+  .btn-secondary {
+    @apply btn bg-white text-navy-900 border border-gray-200
+           hover:bg-gray-50 active:bg-gray-100
+           focus:ring-gray-200;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-gray-600
+           hover:bg-gray-100 hover:text-navy-900
+           focus:ring-gray-200;
+  }
+
+  .btn-danger {
+    @apply btn bg-red-500 text-white
+           hover:bg-red-600 focus:ring-red-500/30;
+  }
+
+  .btn-pro {
+    @apply btn bg-amber-500 text-navy-950
+           hover:bg-amber-600 focus:ring-amber-500/30;
+  }
+
+  .btn-sm {
+    @apply h-9 px-3 text-xs;
+  }
+
+  .btn-lg {
+    @apply h-11 px-6 text-base;
+  }
+
+  /* --- Inputs --- */
+  .input {
+    @apply h-10 w-full px-3 rounded-lg border border-gray-200 bg-white
+           text-sm text-navy-900 placeholder:text-gray-400
+           transition-all duration-150
+           focus:outline-none focus:border-emerald-500 focus:ring-3 focus:ring-emerald-500/20
+           disabled:bg-gray-50 disabled:cursor-not-allowed;
+  }
+
+  .textarea {
+    @apply w-full px-3 py-2 rounded-lg border border-gray-200 bg-white
+           text-sm text-navy-900 placeholder:text-gray-400
+           transition-all duration-150 resize-y min-h-[96px]
+           focus:outline-none focus:border-emerald-500 focus:ring-3 focus:ring-emerald-500/20;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-navy-700 mb-1.5;
+  }
+
+  /* --- Cards --- */
+  .card {
+    @apply bg-white border border-gray-200 rounded-xl shadow-sm;
+  }
+
+  .card-pad {
+    @apply p-6;
+  }
+
+  .card-hover {
+    @apply transition-shadow duration-150 hover:shadow-md;
+  }
+
+  /* --- Sidebar nav --- */
+  .nav-item {
+    @apply flex items-center gap-3 h-10 px-3 rounded-lg
+           text-sm text-gray-300 transition-colors duration-150
+           hover:bg-navy-800 hover:text-white;
+  }
+
+  .nav-item-active {
+    @apply bg-emerald-500/10 text-emerald-400 border-l-2 border-emerald-500
+           pl-[10px];
+  }
+
+  .nav-section {
+    @apply text-micro uppercase text-gray-400 px-3 mt-6 mb-2;
+  }
+
+  /* --- Badge --- */
+  .badge {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-md
+           text-xs font-medium border;
+  }
+
+  .badge-success {
+    @apply badge bg-emerald-50 text-emerald-700 border-emerald-200;
+  }
+
+  .badge-pro {
+    @apply badge bg-amber-50 text-amber-700 border-amber-200;
+  }
+
+  .badge-info {
+    @apply badge bg-blue-50 text-blue-700 border-blue-200;
+  }
+
+  .badge-danger {
+    @apply badge bg-red-50 text-red-700 border-red-200;
+  }
+
+  .badge-neutral {
+    @apply badge bg-gray-100 text-gray-700 border-gray-200;
+  }
+
+  /* --- Table --- */
+  .table {
+    @apply w-full text-sm;
+  }
+  .table thead {
+    @apply bg-gray-50 text-gray-600;
+  }
+  .table th {
+    @apply h-10 px-4 text-left text-xs uppercase tracking-wide font-medium;
+  }
+  .table td {
+    @apply h-12 px-4 border-b border-gray-100 text-navy-700 tnum;
+  }
+  .table tbody tr {
+    @apply transition-colors duration-150 hover:bg-gray-50;
+  }
+
+  /* --- Skeleton loader --- */
+  .skeleton {
+    @apply animate-pulse bg-gray-100 rounded-md;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── */
+/* UTILITIES                                                  */
+/* ────────────────────────────────────────────────────────── */
+@layer utilities {
+  .container-app {
+    @apply max-w-7xl mx-auto px-6 lg:px-8;
+  }
+
+  .container-landing {
+    @apply max-w-6xl mx-auto px-6 lg:px-8;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Hide scrollbar but keep scroll */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
