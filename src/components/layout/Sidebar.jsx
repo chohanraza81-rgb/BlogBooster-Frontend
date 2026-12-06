@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import Badge from '@/components/ui/Badge';
+import { Image as ImageIcon } from 'lucide-react';
 
 const MAIN = [
   { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
@@ -14,6 +15,7 @@ const TOOLS = [
   { to: '/tools/adsense',      label: 'AdSense Scanner',   icon: ShieldCheck },
   { to: '/tools/article',      label: 'Article Writer',    icon: FileText },
   { to: '/tools/keywords',     label: 'Keyword Finder',    icon: Search },
+  { to: '/tools/pinterest',    label: 'Pinterest Kit',     icon: ImageIcon },  // ← NEW
   { to: '/tools/competitor',   label: 'Competitor Spy',    icon: Crown, pro: true },
   { to: '/tools/roadmap',      label: '6-Month Roadmap',   icon: Map },
   { to: '/tools/repurpose',    label: 'Repurpose Engine',  icon: RefreshCw },
