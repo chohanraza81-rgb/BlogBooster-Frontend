@@ -99,6 +99,12 @@ export const endpoints = {
   // Repurpose
   repurpose: (payload) => api.post('/repurpose/generate', payload),
   repurposeHistory: () => api.get('/repurpose/history'),
+  
+  // Pinterest
+generatePinterest: (payload) => api.post('/pinterest/generate', payload),
+pinterestHistory: () => api.get('/pinterest/history'),
+getPinterestKit: (id) => api.get(`/pinterest/${id}`),
+deletePinterestKit: (id) => api.delete(`/pinterest/${id}`),
 
   // Monetization
   monetization: (payload) => api.post('/monetization/generate', payload),
