@@ -16,6 +16,7 @@ const TITLES = {
   '/tools/roadmap': '6-Month Earning Roadmap',
   '/tools/repurpose': 'Traffic & Repurpose Engine',
   '/tools/monetization': 'Monetization Matchmaker',
+  '/tools/pinterest': 'Pinterest Publishing Kit',
   '/settings': 'Settings',
 };
 
