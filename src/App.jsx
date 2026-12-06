@@ -29,6 +29,7 @@ import CompetitorSpy from '@/pages/tools/CompetitorSpy';
 import Roadmap from '@/pages/tools/Roadmap';
 import RepurposeEngine from '@/pages/tools/RepurposeEngine';
 import MonetizationMatchmaker from '@/pages/tools/MonetizationMatchmaker';
+import PinterestKit from '@/pages/tools/PinterestKit';
 
 const queryClient = new QueryClient({
   defaultOptions: {
