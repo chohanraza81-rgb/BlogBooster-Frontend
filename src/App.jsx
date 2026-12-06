@@ -73,6 +73,7 @@ export default function App() {
                   <Route path="/tools/roadmap" element={<Roadmap />} />
                   <Route path="/tools/repurpose" element={<RepurposeEngine />} />
                   <Route path="/tools/monetization" element={<MonetizationMatchmaker />} />
+                  <Route path="/tools/pinterest" element={<PinterestKit />} />
                   <Route path="/settings" element={<Settings />} />
                 </Route>
               </Route>
